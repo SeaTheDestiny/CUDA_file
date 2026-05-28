@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+build/
+*.so
+*.cpython-*.so
+*.o
+*.obj
+
+# Compiled test executables (keep .cu source)
+FLASHATTEN/test_flash_decode
+FLASHATTEN/test_flashatten
+MMA_HGEMM/benchmark_mma_hgemm
+MMA_HGEMM/validate_mma_hgemm
+
+# Logs
+*.log
+
+# IDE/editor
+.vscode/
